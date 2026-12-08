@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Something Is Wrong With My Roblox Dog - Official Countdown</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#08080c;color:#fff;font-family:'Segoe UI',Arial,sans-serif;min-height:100vh;overflow-x:hidden;
+    background-image:radial-gradient(circle at 50% 20%, rgba(255,0,0,.18), transparent 60%),radial-gradient(circle at 10% 90%, rgba(255,0,0,.08), transparent 40%);}
+  .wrap{max-width:860px;margin:0 auto;padding:40px 20px 60px;text-align:center}
+  .badge{display:inline-block;background:#ff0000;color:#fff;font-weight:900;padding:8px 18px;border-radius:999px;letter-spacing:2px;font-size:13px;box-shadow:0 0 25px rgba(255,0,0,.7);margin-bottom:20px;animation:pulse 1.5s infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  h1{font-size:clamp(30px,6vw,60px);line-height:1.05;font-weight:900;text-transform:uppercase;margin:10px 0;text-shadow:0 0 20px rgba(255,0,0,.8),3px 3px 0 #500}
+  h1 span{color:#ff2a2a}
+  .dog{font-size:84px;margin:10px 0;filter:drop-shadow(0 0 20px red);animation:shake 3s infinite}
+  @keyframes shake{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) scale(1.05)}}
+  p.sub{opacity:.85;margin:15px 0 10px;font-size:18px}
+  h2.section{margin:35px 0 10px;font-size:22px;letter-spacing:1px;text-transform:uppercase;border-top:1px solid #333;padding-top:25px}
+  h2.section span{color:#ff2a2a}
+  .countdown{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+  .box{background:#111118;border:2px solid #ff0000;border-radius:14px;min-width:110px;padding:14px 8px;box-shadow:0 0 20px rgba(255,0,0,.3)}
+  .box.green{border-color:#00cc66;box-shadow:0 0 20px rgba(0,204,102,.35)}
+  .box.blue{border-color:#5555ff;box-shadow:0 0 20px rgba(85,85,255,.3)}
+  .box.gray{border-color:#555;box-shadow:none;opacity:.85}
+  .box .num{font-size:38px;font-weight:900;font-variant-numeric:tabular-nums}
+  .box .lbl{font-size:11px;letter-spacing:2px;opacity:.7;margin-top:6px;text-transform:uppercase}
+  .status{margin-top:12px;font-weight:700;font-size:16px;color:#ffb3b3;background:#1a0000;border:1px solid #ff3333;border-radius:12px;padding:12px}
+  .status.green{color:#b3ffcc;background:#001a0e;border-color:#00cc66}
+  .status.blue{color:#cacaFF;background:#00001a;border-color:#5555ff}
+  .status.gray{color:#ccc;background:#111;border-color:#555}
+  .buttons{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  a.btn{text-decoration:none;color:#fff;font-weight:800;padding:14px 22px;border-radius:12px;background:#ff0000;box-shadow:0 5px 0 #800;transition:.15s}
+  a.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #800}
+  a.btn.secondary{background:#222233;box-shadow:0 5px 0 #000;border:1px solid #444}
+  .footer{margin-top:30px;opacity:.6;font-size:14px;line-height:1.8}
+  .creepy{margin-top:20px;font-family:monospace;color:#ff5555;opacity:.8;animation:flicker 2s infinite}
+  @keyframes flicker{0%,100%{opacity:.8}50%{opacity:.3}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">⚠️ OFFICIAL COUNTDOWN ⚠️</div>
+  <div class="dog">🐶👁️</div>
+  <h1>Something Is Wrong<br><span>With My Roblox Dog</span></h1>
+  <p class="sub">Starring Nemair & DexterPlazyRBLX</p>
+
+  <h2 class="section">🎬 Teaser 1</h2>
+  <div class="countdown">
+    <div class="box"><div class="num" id="d">00</div><div class="lbl">Days</div></div>
+    <div class="box"><div class="num" id="h">00</div><div class="lbl">Hours</div></div>
+    <div class="box"><div class="num" id="m">00</div><div class="lbl">Mins</div></div>
+    <div class="box"><div class="num" id="s">00</div><div class="lbl">Secs</div></div>
+  </div>
+  <div class="status" id="status">Loading...</div>
+
+  <h2 class="section">🎄 <span>Teaser 2 — Christmas</span></h2>
+  <div class="countdown">
+    <div class="box green"><div class="num" id="d3">00</div><div class="lbl">Days</div></div>
+    <div class="box green"><div class="num" id="h3">00</div><div class="lbl">Hours</div></div>
+    <div class="box green"><div class="num" id="m3">00</div><div class="lbl">Mins</div></div>
+    <div class="box green"><div class="num" id="s3">00</div><div class="lbl">Secs</div></div>
+  </div>
+  <div class="status green" id="status3">Loading...</div>
+
+  <h2 class="section">❓ Teaser 3 — ???</h2>
+  <div class="countdown">
+    <div class="box gray"><div class="num">?</div><div class="lbl">Days</div></div>
+    <div class="box gray"><div class="num">?</div><div class="lbl">Hours</div></div>
+    <div class="box gray"><div class="num">?</div><div class="lbl">Mins</div></div>
+    <div class="box gray"><div class="num">?</div><div class="lbl">Secs</div></div>
+  </div>
+  <div class="status gray">👁️ Teaser 3 date UNKNOWN... the dog hasn't decided yet. Check back soon.</div>
+
+  <h2 class="section">🐺 <span>Full Series — 2027</span></h2>
+  <div class="countdown">
+    <div class="box blue"><div class="num" id="d2">00</div><div class="lbl">Days</div></div>
+    <div class="box blue"><div class="num" id="h2">00</div><div class="lbl">Hours</div></div>
+    <div class="box blue"><div class="num" id="m2">00</div><div class="lbl">Mins</div></div>
+    <div class="box blue"><div class="num" id="s2">00</div><div class="lbl">Secs</div></div>
+  </div>
+  <div class="status blue" id="status2">Loading...</div>
+
+  <div class="buttons">
+    <a class="btn" href="https://www.youtube.com/channel/UCQQRxZZEosCtu7Wo9XKzW4w" target="_blank">Subscribe NemairYT</a>
+    <a class="btn secondary" href="https://m.youtube.com/@DexterPlazyRBLX" target="_blank">DexterPlazyRBLX</a>
+    <a class="btn secondary" href="https://www.youtube.com/@IdjiotsSpade" target="_blank">Idjiots Squad</a>
+  </div>
+
+  <div class="footer">
+    Teaser 1: <b>Dec 9, 2026</b> (backup Dec 16) • Teaser 2: <b>Christmas Dec 25, 2026</b> • Teaser 3: <b>TBD</b><br>
+    Full Series: <b>March 2027</b> (backup <b>Aug 20, 2027</b>)<br><br>
+    Don't trust the dog. Don't follow the dog.
+  </div>
+  <div class="creepy" id="creepy">he is watching... he is watching... he is watching...</div>
+</div>
+
+<script>
+  const t1a = new Date('2026-12-09T15:00:00Z').getTime();
+  const t1b = new Date('2026-12-16T15:00:00Z').getTime();
+  const t2 = new Date('2026-12-25T15:00:00Z').getTime();
+  const s1 = new Date('2027-03-01T15:00:00Z').getTime();
+  const s2 = new Date('2027-08-20T15:00:00Z').getTime();
+
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function setCd(target, suffix){
+    let diff = target - Date.now();
+    if(diff < 0) diff = 0;
+    document.getElementById('d'+suffix).textContent=pad(Math.floor(diff/1000/60/60/24));
+    document.getElementById('h'+suffix).textContent=pad(Math.floor(diff/1000/60/60)%24);
+    document.getElementById('m'+suffix).textContent=pad(Math.floor(diff/1000/60)%60);
+    document.getElementById('s'+suffix).textContent=pad(Math.floor(diff/1000)%60);
+  }
+
+  function tick(){
+    const now = Date.now();
+    const st = document.getElementById('status');
+    const st3 = document.getElementById('status3');
+    const st2 = document.getElementById('status2');
+
+    if(now < t1a){ setCd(t1a,''); st.textContent='⏳ TEASER 1 drops TOMORROW (Dec 9) — unless the dog delays it...'; }
+    else if(now < t1b){ setCd(t1b,''); st.textContent='👁️ Delayed... Final teaser 1 locked to Dec 16.'; }
+    else { setCd(t1b,''); st.textContent='🚨 TEASER 1 IS OUT! Go watch on NemairYT! 🚨'; }
+
+    if(now < t2){ setCd(t2,'3'); st3.textContent='🎄 TEASER 2 drops on CHRISTMAS (Dec 25) — holiday horror...'; }
+    else { setCd(t2,'3'); st3.textContent='🎄 TEASER 2 IS OUT! Merry scary Christmas! 🎄'; }
+
+    if(now < s1){ setCd(s1,'2'); st2.textContent='📅 FULL SERIES targeting March 2027...'; }
+    else if(now < s2){ setCd(s2,'2'); st2.textContent='🐺 Final guaranteed drop: August 20, 2027'; }
+    else { setCd(s2,'2'); st2.textContent='🚨 FULL SERIES IS OUT! 🐶'; }
+  }
+  setInterval(tick,1000); tick();
+
+  const phrases = ['he is watching...','do not pet him after midnight...','dex saw it too...','teaser 2 on christmas...','teaser 3 unknown...','march 2027... august 20th...'];
+  let i=0;
+  setInterval(()=>{ i=(i+1)%phrases.length; document.getElementById('creepy').textContent = phrases[i].repeat(3); },2500);
+</script>
+<script>window.__CF$cv$params={r:'a66a20775b939339',t:'MTc5NjcxNTY3Nw==',u:'01a25499877d71bc9e8436135a766fe2',ut:'CoeRP4StTsxnhHgOpSs_K5CeiOvUudxt8G1u9F5ppX8zd1G82Fnrx1saCQv1UNgekawAXPNjxunBMMDNf0BRGBM04vlx7ogxwTCWGD0p9emLH87q0RwtmuQXmShrCoBjkXzq2BUAhsV1_WWNjeZFcFskthbC6565P1jW6wC6COhSbMzTCpOXH1W9hbB88leZrg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a66a20775b939339',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
